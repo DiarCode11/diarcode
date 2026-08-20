@@ -1,0 +1,184 @@
+---
+title: Getting Started
+theme:
+  breadcrumb: false
+---
+
+# Getting Started
+ 
+Selamat datang! Dokumentasi ini membahas beberapa framework/library JavaScript populer untuk membangun antarmuka pengguna (UI) dan aplikasi web — React, Vue, Next.js, dan Nuxt.js. Kamu bisa pilih salah satu untuk mulai belajar, atau baca semuanya untuk membandingkan.
+ 
+## Framework Apa yang Akan Dibahas?
+ 
+| Framework | Dibuat oleh | Karakteristik utama |
+|---|---|---|
+| **React** | Meta (Facebook) | Library UI berbasis komponen, pakai JSX |
+| **Vue** | Evan You | Sintaks mirip HTML, mudah dipelajari pemula |
+| **Next.js** | Vercel | Framework full-stack berbasis React (SSR, routing, API) |
+| **Nuxt.js** | Nuxt Team | Framework full-stack berbasis Vue (SSR, routing, API) |
+ 
+Perlu dipahami: **React dan Vue** adalah *library/framework UI* murni, sedangkan **Next.js dan Nuxt.js** adalah *meta-framework* yang dibangun di atas React dan Vue — menambahkan fitur seperti routing otomatis, server-side rendering, dan API routes.
+ 
+## Prasyarat
+ 
+Sebelum mulai belajar framework manapun di dokumentasi ini, pastikan kamu sudah punya:
+ 
+- **Node.js** versi 18 ke atas — [download di sini](https://nodejs.org)
+- Pemahaman dasar **HTML, CSS, dan JavaScript** (terutama function, array, dan object)
+- Text editor (disarankan [VS Code](https://code.visualstudio.com))
+- Familiar dengan terminal/command line dasar
+## Instalasi
+ 
+### React
+ 
+```bash
+npm create vite@latest my-app -- --template react
+cd my-app
+npm install
+npm run dev
+```
+ 
+### Vue
+ 
+```bash
+npm create vite@latest my-app -- --template vue
+cd my-app
+npm install
+npm run dev
+```
+ 
+### Next.js
+ 
+```bash
+npx create-next-app@latest my-app
+cd my-app
+npm run dev
+```
+ 
+### Nuxt.js
+ 
+```bash
+npx nuxi@latest init my-app
+cd my-app
+npm install
+npm run dev
+```
+ 
+Setelah dijalankan, buka `http://localhost:3000` (Next.js/Nuxt.js) atau `http://localhost:5173` (React/Vue via Vite) di browser. Kalau muncul halaman default, setup kamu berhasil. 🎉
+ 
+## Perbandingan Komponen Pertama
+ 
+Berikut contoh komponen sederhana "Hello World" di keempatnya, supaya kamu bisa lihat perbedaan sintaksnya secara langsung.
+ 
+### React
+ 
+```jsx
+function HelloWorld() {
+  return <h1>Hello, React!</h1>
+}
+ 
+export default HelloWorld
+```
+ 
+### Vue
+ 
+```vue
+<template>
+  <h1>Hello, Vue!</h1>
+</template>
+ 
+<script setup>
+// logic komponen di sini
+</script>
+```
+ 
+### Next.js
+ 
+```jsx
+// app/page.tsx
+export default function HomePage() {
+  return <h1>Hello, Next.js!</h1>
+}
+```
+ 
+### Nuxt.js
+ 
+```vue
+<!-- pages/index.vue -->
+<template>
+  <h1>Hello, Nuxt.js!</h1>
+</template>
+```
+ 
+## Konsep Dasar yang Sama di Semua Framework
+ 
+Walaupun sintaksnya beda, keempat framework ini punya konsep inti yang mirip:
+ 
+- **Komponen** — UI dipecah jadi bagian-bagian kecil yang bisa dipakai ulang
+- **Reactivity/State** — data yang berubah otomatis memperbarui tampilan
+- **Props** — cara mengirim data dari komponen induk ke komponen anak
+- **Lifecycle** — momen-momen tertentu dalam "hidup" sebuah komponen (saat muncul, update, dihapus)
+Khusus Next.js dan Nuxt.js, ada tambahan konsep karena sifatnya full-stack:
+ 
+- **File-based Routing** — struktur folder otomatis jadi URL, tanpa setup router manual
+- **Server-Side Rendering (SSR)** — halaman dirender di server sebelum dikirim ke browser
+- **API Routes** — bisa bikin backend/API langsung di dalam project yang sama
+## Struktur Folder Project
+ 
+**React / Vue (via Vite):**
+ 
+```
+my-app/
+  src/
+    components/     komponen-komponen kecil
+    App              komponen utama
+    main             entry point aplikasi
+  public/            file statis (gambar, favicon, dll)
+  index.html
+  package.json
+```
+ 
+**Next.js:**
+ 
+```
+my-app/
+  app/
+    layout.tsx       layout utama
+    page.tsx          halaman utama (route "/")
+    about/
+      page.tsx         route "/about" otomatis dari nama folder
+  public/
+  package.json
+```
+ 
+**Nuxt.js:**
+ 
+```
+my-app/
+  pages/
+    index.vue          halaman utama (route "/")
+    about.vue           route "/about" otomatis dari nama file
+  components/
+  public/
+  package.json
+```
+ 
+## Mana yang Harus Dipelajari Duluan?
+ 
+Kalau kamu masih bingung mulai dari mana, berikut panduan singkat:
+ 
+- **Baru belajar frontend, mau paham fundamental dulu** → mulai dari **React** atau **Vue**
+- **Sudah paham React, mau bikin aplikasi web lengkap (routing, SSR, API)** → lanjut ke **Next.js**
+- **Sudah paham Vue, mau bikin aplikasi web lengkap (routing, SSR, API)** → lanjut ke **Nuxt.js**
+- **Langsung mau bikin produk nyata tanpa banyak setup manual** → langsung mulai dari **Next.js** atau **Nuxt.js**
+Umumnya disarankan paham dasar React/Vue dulu sebelum masuk ke Next.js/Nuxt.js, karena keduanya dibangun di atas konsep React/Vue.
+ 
+## Langkah Selanjutnya
+ 
+Setelah paham dasar di halaman ini, lanjut ke materi per-framework:
+ 
+1. **React** — Components & JSX, State & Hooks
+2. **Vue** — Components & Templates, Reactivity
+3. **Next.js** — Routing, Server Components, API Routes
+4. **Nuxt.js** — Routing, Server Routes, Data Fetching
+ 

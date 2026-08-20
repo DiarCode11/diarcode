@@ -1,0 +1,15 @@
+{
+  "index": {
+    "title": "Home",
+    "display": "hidden",
+    "theme": { "breadcrumb": false }
+  },
+  "react": {
+    "title": "React",
+    "type": "page"
+  },
+  "vue": {
+    "title": "Vue",
+    "type": "page"
+  }
+}
